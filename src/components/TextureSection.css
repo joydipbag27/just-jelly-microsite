@@ -126,15 +126,15 @@
 }
 
 .texture-word {
-  padding: 2.5rem 2rem;
+  padding: 2.75rem 2.25rem;
   background: var(--white);
-  border-radius: 28px;
+  border-radius: 36px;
   box-shadow: 
-    0 8px 30px rgba(0, 0, 0, 0.08),
-    0 0 0 1px rgba(255, 77, 125, 0.08);
+    0 2px 12px rgba(0, 0, 0, 0.04),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
   transition: var(--transition-bounce);
   cursor: default;
-  border: 2px solid transparent;
+  border: 1px solid rgba(255, 77, 125, 0.08);
   position: relative;
   overflow: hidden;
 }
@@ -145,19 +145,19 @@
   top: 0;
   left: 0;
   width: 100%;
-  height: 4px;
+  height: 3px;
   background: var(--gradient-pink);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.4s ease;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .texture-word:hover {
-  transform: translateY(-12px) scale(1.03);
+  transform: translateY(-12px);
   box-shadow: 
-    0 25px 70px rgba(255, 77, 125, 0.2),
-    0 0 0 1px var(--pink-light);
-  border-color: var(--pink-lighter);
+    0 16px 48px rgba(255, 77, 125, 0.12),
+    0 0 0 1px rgba(255, 77, 125, 0.12);
+  border-color: rgba(255, 77, 125, 0.15);
 }
 
 .texture-word:hover::before {

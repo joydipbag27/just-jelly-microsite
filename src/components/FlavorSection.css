@@ -93,9 +93,10 @@
 }
 
 .flavor-title {
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
   color: var(--gray-dark);
   line-height: 1.1;
+  font-size: clamp(2rem, 5vw, 3.5rem);
 }
 
 .flavor-description {
@@ -116,16 +117,17 @@
 }
 
 .flavor-feature {
-  padding: 2rem;
+  padding: 2.25rem;
   background: var(--white);
-  border-radius: 24px;
+  border-radius: 32px;
   box-shadow: 
-    0 4px 20px rgba(0, 0, 0, 0.06),
-    0 0 0 1px rgba(255, 77, 125, 0.05);
+    0 2px 12px rgba(0, 0, 0, 0.04),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
   transition: var(--transition-smooth);
   cursor: default;
   position: relative;
   overflow: hidden;
+  border: 1px solid rgba(255, 77, 125, 0.08);
 }
 
 .flavor-feature::before {
@@ -141,14 +143,15 @@
 }
 
 .flavor-feature:hover {
-  transform: translateY(-8px) scale(1.02);
+  transform: translateY(-10px);
   box-shadow: 
-    0 20px 50px rgba(255, 77, 125, 0.15),
-    0 0 0 1px var(--pink-light);
+    0 16px 48px rgba(255, 77, 125, 0.12),
+    0 0 0 1px rgba(255, 77, 125, 0.12);
+  border-color: rgba(255, 77, 125, 0.15);
 }
 
 .flavor-feature:hover::before {
-  opacity: 0.03;
+  opacity: 0.02;
 }
 
 .feature-icon {
