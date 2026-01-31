@@ -22,13 +22,13 @@
 
 .highlight-stat {
   margin: 4rem auto;
-  padding: 4.5rem 3.5rem;
+  padding: 5rem 4rem;
   background: var(--gradient-pink);
   border-radius: 48px;
   max-width: 650px;
   box-shadow: 
-    0 30px 80px rgba(255, 77, 125, 0.35),
-    0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+    0 24px 64px rgba(255, 77, 125, 0.28),
+    0 0 0 1px rgba(255, 255, 255, 0.15) inset;
   position: relative;
   overflow: hidden;
 }
@@ -104,15 +104,15 @@
 }
 
 .detail-card {
-  padding: 2.75rem 2.25rem;
+  padding: 3rem 2.5rem;
   background: var(--white);
-  border-radius: 28px;
+  border-radius: 32px;
   transition: var(--transition-smooth);
   cursor: default;
-  border: 2px solid transparent;
+  border: 1px solid rgba(255, 77, 125, 0.08);
   box-shadow: 
-    0 6px 25px rgba(0, 0, 0, 0.06),
-    0 0 0 1px rgba(255, 77, 125, 0.05);
+    0 2px 12px rgba(0, 0, 0, 0.04),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
   position: relative;
   overflow: hidden;
 }
@@ -130,15 +130,15 @@
 }
 
 .detail-card:hover {
-  transform: translateY(-10px) scale(1.02);
-  border-color: var(--pink-light);
+  transform: translateY(-12px);
+  border-color: rgba(255, 77, 125, 0.15);
   box-shadow: 
-    0 25px 60px rgba(255, 77, 125, 0.15),
-    0 0 0 1px var(--pink-light);
+    0 16px 48px rgba(255, 77, 125, 0.12),
+    0 0 0 1px rgba(255, 77, 125, 0.12);
 }
 
 .detail-card:hover::before {
-  opacity: 0.04;
+  opacity: 0.02;
 }
 
 .detail-icon {
