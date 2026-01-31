@@ -1,0 +1,42 @@
+/* ============================================
+   APP COMPONENT STYLES
+   ============================================ */
+
+.App {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gradient-pink);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pink-primary);
+}
+
+/* Selection color */
+::selection {
+  background: var(--pink-primary);
+  color: var(--white);
+}
+
+::-moz-selection {
+  background: var(--pink-primary);
+  color: var(--white);
+}
